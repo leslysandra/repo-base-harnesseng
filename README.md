@@ -14,12 +14,13 @@ Proyecto base en Python con FastAPI, pruebas automatizadas con `pytest` y soport
 ├── .env.example
 ├── pytest.ini
 ├── requirements.txt
-├── app/
-│   ├── __init__.py
-│   ├── main.py
-│   └── routes/
+├── src/
+│   └── app/
 │       ├── __init__.py
-│       └── tareas.py
+│       ├── main.py
+│       └── routes/
+│           ├── __init__.py
+│           └── tareas.py
 ├── tests/
 │   └── test_api.py
 └── docs/
@@ -56,7 +57,7 @@ Proyecto base en Python con FastAPI, pruebas automatizadas con `pytest` y soport
 4. Iniciar el servidor de desarrollo:
 
    ```bash
-   uvicorn app.main:app --reload
+   uvicorn app.main:app --app-dir src --reload
    ```
 
 La API estará disponible en `http://localhost:8000` y la documentación interactiva en `http://localhost:8000/docs`.
@@ -74,8 +75,8 @@ pytest
 ```
 o
 ```bash
-docker compose run --rm app pytest
+docker compose run --rm api pytest
 ```
 
 ## Para detenerlo
-`Ctrl + C`, y luego `docker compose down`.# repo-base-harnesseng
+`Ctrl + C`, y luego `docker compose down`.
