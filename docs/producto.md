@@ -15,7 +15,7 @@ Proveer una API REST sencilla y extensible para administrar tareas pendientes, s
 
 ## Convenciones
 - Los errores se devuelven como `{"error": "mensaje en español"}`.
-- Cada grupo de endpoints vive en su propio archivo dentro de `app/routes/`.
+- Cada grupo de endpoints vive en su propio archivo dentro de `src/app/routes/`.
 - Los datos viven en memoria (no hay base de datos todavía).
 
 ## Próximos pasos sugeridos
